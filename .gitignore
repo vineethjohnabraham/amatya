@@ -1,0 +1,19 @@
+# Dependencies and builds
+node_modules/
+portal/dist/
+portal/release/
+*.zip
+
+# Portal database, backups and generated demo logins (private)
+portal/data/
+*.db
+*.db-*
+DEMO-ACCOUNTS.txt
+
+# Local tooling and editor files
+.claude/
+.env
+.env.*
+~$*
+.DS_Store
+Thumbs.db
